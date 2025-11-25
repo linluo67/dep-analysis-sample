@@ -1,0 +1,8 @@
+# Production dependencies
+flask==2.3.2
+sqlalchemy==2.0.19
+redis==4.6.0
+requests==2.31.0
+python-dotenv==1.0.0
+pydantic==2.1.1
+gunicorn==21.2.0
